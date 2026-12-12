@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Manga</title>
+
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      text-align: center;
+    }
+
+    header {
+      padding: 25px;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    .pages {
+      max-width: 850px;
+      margin: auto;
+      padding: 0 10px 30px;
+    }
+
+    .pages img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>My Manga</h1>
+    <h2>Chapter 1</h2>
+  </header>
+
+  <div class="pages">
+    <img src="CH.%201/page.%201.png" alt="Page 1">
+    <img src="CH.%201/page.%202.png" alt="Page 2">
+  </div>
+
+</body>
+</html>
